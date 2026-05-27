@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FileOrganizerSimulator/1.0.0": {
+        "runtime": {
+          "FileOrganizerSimulator.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FileOrganizerSimulator/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

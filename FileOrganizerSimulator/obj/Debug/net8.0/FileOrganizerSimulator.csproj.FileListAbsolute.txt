@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\bin\Debug\net8.0\FileOrganizerSimulator.exe
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\bin\Debug\net8.0\FileOrganizerSimulator.deps.json
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\bin\Debug\net8.0\FileOrganizerSimulator.runtimeconfig.json
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\bin\Debug\net8.0\FileOrganizerSimulator.dll
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\bin\Debug\net8.0\FileOrganizerSimulator.pdb
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.dll
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\refint\FileOrganizerSimulator.dll
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.pdb
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\FileOrganizerSimulator.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\FileOrganizerSimulator\FileOrganizerSimulator\obj\Debug\net8.0\ref\FileOrganizerSimulator.dll
